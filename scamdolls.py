@@ -725,8 +725,8 @@ async def send_card_message(card_data: dict, response_override: str = None):
 𓄳 <code>{ext3}</code>
 """
         keyboard = InlineKeyboardMarkup(inline_keyboard=[
-            [InlineKeyboardButton("𖥻 INFO", url="https://t.me/infocherrys"),
-             InlineKeyboardButton("𖥻 REFES", url="https://t.me/+oS0yU_A2yGxjMjQ0")],
+            [InlineKeyboardButton("𖥻 DUDAS", url="t.me/dollypriv"),
+             InlineKeyboardButton("𖥻 REFES", url="https://t.me/cdollspriv")],
         ])
 
         image_url = random.choice(IMAGES_URL)
